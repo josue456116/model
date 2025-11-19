@@ -1,0 +1,158 @@
+/* ======================================================
+   ESTILO GLOBAL MODERNO
+   ====================================================== */
+body {
+    margin: 0;
+    background: linear-gradient(135deg, #121216, #0a0a0d);
+    font-family: "Poppins", Arial, sans-serif;
+    color: #f0f0f5;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    box-sizing: border-box;
+}
+
+/* ======================================================
+   CONTENEDOR PRINCIPAL
+   ====================================================== */
+.container {
+    text-align: center;
+    background: rgba(255, 255, 255, 0.06);
+    padding: 45px 35px;
+    border-radius: 18px;
+    backdrop-filter: blur(12px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.38);
+    border: 1px solid rgba(255, 255, 255, 0.10);
+    max-width: 470px;
+    width: 100%;
+    animation: fadeIn 0.7s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.container h1 {
+    font-size: 27px;
+    font-weight: 700;
+    background: linear-gradient(90deg, #4da3ff, #92c4ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #a6b8d8;
+    font-size: 15px;
+    margin-bottom: 25px;
+}
+
+/* ======================================================
+   BOTÓN PRINCIPAL
+   ====================================================== */
+#btnStart {
+    padding: 15px 26px;
+    background: linear-gradient(135deg, #0050ff, #00a2ff);
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    transition: 0.25s ease;
+    box-shadow: 0 5px 18px rgba(0, 110, 255, 0.45);
+}
+
+#btnStart:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(0, 150, 255, 0.6);
+}
+
+/* ======================================================
+   ESTADO — MICRÓFONO
+   ====================================================== */
+#estado {
+    margin-top: 15px;
+    font-size: 16px;
+    font-weight: 400;
+    color: #b8c7e6;
+}
+
+/* ======================================================
+   VISUALIZADOR DE AUDIO
+   ====================================================== */
+.audio-visualizer {
+    margin: 28px auto;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.bar {
+    width: 12px;
+    height: 26px;
+    background: #00f2ff;
+    border-radius: 6px;
+    animation: bounce 1.1s infinite ease-in-out;
+    opacity: 0.8;
+}
+
+#bar2 { animation-delay: 0.18s; }
+#bar3 { animation-delay: 0.32s; }
+
+@keyframes bounce {
+    0%   { transform: scaleY(1); }
+    50%  { transform: scaleY(3.2); }
+    100% { transform: scaleY(1); }
+}
+
+/* ======================================================
+   RESULTADOS
+   ====================================================== */
+#prediccion {
+    margin-top: 30px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.07);
+    border-radius: 14px;
+    font-size: 19px;
+    line-height: 1.6;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    box-shadow: inset 0 0 15px rgba(255, 255, 255, 0.05);
+    min-height: 65px;
+    transition: 0.2s ease-in-out;
+}
+
+/* ======================================================
+   BOTÓN VOLVER
+   ====================================================== */
+.back {
+    margin-top: 32px;
+    display: block;
+    color: #84b7ff;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 500;
+    transition: 0.22s ease;
+}
+
+.back:hover {
+    color: #d8e9ff;
+    text-shadow: 0 0 8px #78aaff;
+}
+
+/* ======================================================
+   FOOTER (FIJO ABAJO)
+   ====================================================== */
+footer {
+    position: fixed;
+    bottom: 12px;
+    left: 0;
+    right: 0;
+    text-align: center;
+    color: #7d8ca8;
+    font-size: 13px;
+}

@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Teachable Machine – Menú</title>
+
+    <style>
+        /* ============================================================
+           FONDO PREMIUM ANIMADO
+        ============================================================ */
+        body {
+            margin: 0;
+            height: 100vh;
+            font-family: 'Poppins', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+
+            background: linear-gradient(120deg, #6ec6ff, #e1bee7, #ffccbc);
+            background-size: 300% 300%;
+            animation: gradientMove 12s ease infinite;
+        }
+
+        @keyframes gradientMove {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+
+        /* ============================================================
+           TARJETA PRINCIPAL GLASSMORPHISM
+        ============================================================ */
+        .menu {
+            text-align: center;
+            padding: 50px 60px;
+            width: 480px;
+            background: rgba(255, 255, 255, 0.2);
+            border-radius: 25px;
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(255, 255, 255, 0.35);
+            box-shadow: 0 20px 35px rgba(0, 0, 0, 0.2);
+            animation: fadeIn 0.9s ease-out;
+            transform-style: preserve-3d;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(40px) scale(0.95); }
+            to { opacity: 1; transform: translateY(0) scale(1); }
+        }
+
+        /* Título */
+        h1 {
+            margin-bottom: 40px;
+            font-size: 40px;
+            font-weight: 700;
+            color: #0d47a1;
+            text-shadow: 0px 3px 12px rgba(0, 0, 0, 0.15);
+            letter-spacing: 1px;
+        }
+
+        /* ============================================================
+           BOTONES PREMIUM
+        ============================================================ */
+        .btn {
+            display: block;
+            width: 300px;
+            padding: 18px;
+            margin: 18px auto;
+            border-radius: 16px;
+            text-decoration: none;
+            font-size: 22px;
+            font-weight: 600;
+            color: #fff;
+
+            background: linear-gradient(135deg, #1e88e5, #42a5f5);
+            box-shadow: 0 8px 20px rgba(25, 118, 210, 0.45);
+
+            transition: all 0.4s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Efecto de brillo */
+        .btn::before {
+            content: "";
+            position: absolute;
+            top: 0; left: -100%;
+            width: 100%; height: 100%;
+            background: rgba(255, 255, 255, 0.28);
+            transform: skewX(-25deg);
+            transition: 0.7s;
+        }
+
+        .btn:hover::before {
+            left: 120%;
+        }
+
+        .btn:hover {
+            transform: translateY(-6px) scale(1.04);
+            box-shadow: 0 14px 34px rgba(30, 136, 229, 0.55);
+            background: linear-gradient(135deg, #1565c0, #64b5f6);
+        }
+
+        .btn:active {
+            transform: scale(0.96);
+        }
+
+        /* ============================================================
+           FOOTER MODERNO
+        ============================================================ */
+        footer {
+            position: fixed;
+            bottom: 15px;
+            width: 100%;
+            text-align: center;
+            font-size: 15px;
+            font-weight: 500;
+            color: #ffffff;
+            opacity: 0.86;
+            text-shadow: 0px 2px 4px rgba(0,0,0,0.3);
+        }
+
+        /* ============================================================
+           RESPONSIVE
+        ============================================================ */
+        @media (max-width: 768px) {
+            .menu {
+                width: 90%;
+                padding: 30px;
+            }
+
+            h1 {
+                font-size: 28px;
+            }
+
+            .btn {
+                width: 100%;
+                font-size: 18px;
+                padding: 14px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="menu">
+        <h1>Teachable Machine – Menú</h1>
+
+        <a href="face_model/index.html" class="btn">Modelo 1</a>
+        <a href="voice_model/index.html" class="btn">Modelo 2</a>
+        <a href="pose_model/index.html" class="btn">Modelo 3</a>
+    </div>
+
+    <footer>© 2025 – Proyecto Teachable Machine</footer>
+
+</body>
+</html>

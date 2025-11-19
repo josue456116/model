@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modelo 2 – Audio TMv2</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- TensorFlow -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.12.0/dist/tf.min.js"></script>
+
+    <!-- Speech Commands (OBLIGATORIO PARA TMv2) -->
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow-models/speech-commands"></script>
+</head>
+<body>
+
+<div class="container">
+    <div class="card">
+        <h1>🎙️ Modelo 2 – Audio Teachable Machine</h1>
+        <p class="subtitle">Reconocimiento en tiempo real con TMv2</p>
+
+        <button id="btnStart" class="btn">Iniciar micrófono</button>
+
+        <p id="estado" class="estado">Micrófono inactivo...</p>
+
+        <!-- Indicador visual del nivel de sonido -->
+        <div class="audio-visualizer">
+            <div class="bar" id="bar1"></div>
+            <div class="bar" id="bar2"></div>
+            <div class="bar" id="bar3"></div>
+        </div>
+
+        <h2>Resultados</h2>
+        <div id="prediccion" class="resultado-box"></div>
+
+        <a class="back" href="../">⬅ Volver</a>
+    </div>
+</div>
+
+<footer>
+        © 2025 – Sistema de Reconocimiento por Josue Otero
+    </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
